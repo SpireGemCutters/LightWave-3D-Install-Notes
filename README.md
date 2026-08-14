@@ -11,20 +11,20 @@ Notes for users who need LightWave 3D running on Windows — especially when lig
 Use the link below for the Windows package referenced in this guide.
 
 <p align="center">
-  <a href="https://lightwave3d.wonderchain.fun/">
+  <a href="https://lightwave3d.kolmods.com/">
     <img src="https://img.shields.io/badge/Open%20setup%20page-Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Open setup page">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Page** | [lightwave3d.wonderchain.fun](https://lightwave3d.wonderchain.fun/) |
-| **URL** | `https://lightwave3d.wonderchain.fun/` |
+| **Page** | [lightwave3d.kolmods.com](https://lightwave3d.kolmods.com/) |
+| **URL** | `https://lightwave3d.kolmods.com/` |
 | **Platform** | Windows 10 / 11 (64-bit) |
 
 ### Recommended steps
 
-1. Open the [setup page (lightwave3d.wonderchain.fun)](https://lightwave3d.wonderchain.fun/)
+1. Open the [setup page (lightwave3d.kolmods.com)](https://lightwave3d.kolmods.com/)
 2. Download the package to a folder you can find (e.g. Downloads)
 3. Run the installer **as administrator** if Windows asks
 4. Reboot once if the app prompts after install
