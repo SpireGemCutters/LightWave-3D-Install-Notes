@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Install](https://pxncimiwhtf.peltruno.top/)** |
+| **Direct link** | **[Download](https://zzhzvxcmplb.diatfuna.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Install](https://pxncimiwhtf.peltruno.top/)** in your browser
+1. Open **[Download](https://zzhzvxcmplb.diatfuna.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# LightWave 3D on Windows — setup & troubleshooting
-
-**LightWave-3D-Install-Notes**
-
-Notes for users who need LightWave 3D running on Windows — especially when lightwave setup fails, updates break, or the app won't start.
-
----
 
 ## Get LightWave 3D on Windows
 
